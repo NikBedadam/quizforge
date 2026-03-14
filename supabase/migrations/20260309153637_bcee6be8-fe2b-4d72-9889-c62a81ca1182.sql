@@ -1,0 +1,1 @@
+CREATE POLICY "Authenticated users can delete quizzes" ON public.quizzes FOR DELETE TO authenticated USING (true);
