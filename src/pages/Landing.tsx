@@ -45,7 +45,7 @@ const Landing = () => {
           </div>
           <h1 className="text-4xl font-extrabold tracking-tight text-foreground sm:text-6xl">
             Ace Your Next
-            <span className="block bg-clip-text text-transparent [background:var(--gradient-primary)]"> Tech Interview</span>
+            <span className="block font-bold text-purple-600 dark:text-purple-400"> Tech Interview</span>
           </h1>
           <p className="mx-auto mt-6 max-w-2xl text-lg text-muted-foreground">
             Practice coding problems, system design, and behavioral questions with timed quizzes, instant feedback, and detailed analytics.
